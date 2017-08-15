@@ -1,0 +1,1 @@
+I am too tired of life. I am just waiting for death.
